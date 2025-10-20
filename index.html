@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WanderAway — Travel Experiences</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">WanderAway</h1>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta">Book Now</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Explore the world — one trip at a time</h2>
+        <p>Handpicked destinations, local experiences and guided tours. Make memories that last.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#destinations">See Destinations</a>
+          <a class="btn ghost" href="#contact">Get a Quote</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Unsplash image used as example; you can replace with your own images saved locally -->
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=60" alt="beach sunset">
+      </div>
+    </div>
+  </section>
+
+  <section id="destinations" class="destinations container">
+    <h3>Popular Destinations</h3>
+    <div class="grid cols-3">
+      <article class="card">
+        <img src="https://media.istockphoto.com/id/533292615/photo/alley-in-snowy-morning.jpg?s=612x612&w=0&k=20&c=LKQgMoqdgHP5PkelvEMdwXhCMG_M1XhGoFT27-Hjrk4=" alt="mountains">
+        <div class="card-body">
+          <h4>Snowy Peaks</h4>
+          <p>7 days guided trek with expert guides and cozy mountain stays.</p>
+          <a class="small-btn" href="#contact">Book</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=60" alt="city skyline">
+        <div class="card-body">
+          <h4>City Lights</h4>
+          <p>Luxury city breaks with curated cultural experiences.</p>
+          <a class="small-btn" href="#contact">Book</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="desert">
+        <div class="card-body">
+          <h4>Desert Escape</h4>
+          <p>Starlit camps, camel rides and traditional feasts.</p>
+          <a class="small-btn" href="#contact">Book</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery container">
+    <h3>Gallery</h3>
+    <div class="grid cols-4 gallery-grid">
+      <!-- sample images; replace with your own or save locally and update src to ./images/... -->
+      <img alt="gallery1" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=60">
+      <img alt="gallery2" src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=60">
+      <img alt="gallery3" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60">
+      <img alt="gallery4" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60">
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <div class="about-inner">
+      <div>
+        <h3>About WanderAway</h3>
+        <p>WanderAway is a boutique travel agency focused on meaningful travel. We design easy-to-book itineraries with local partners so your trip feels authentic and effortless.</p>
+        <ul>
+          <li>Custom itineraries</li>
+          <li>Small-group departures</li>
+          <li>24/7 local support</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="about travel">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h3>Contact Us</h3>
+    <form class="contact-form" action="#" onsubmit="alert('Form demo — replace action with your back-end or a service') ; return false;">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+      </div>
+      <textarea name="message" placeholder="Tell us about your dream trip" rows="5" required></textarea>
+      <div class="form-actions">
+        <button class="btn" type="submit">Send Message</button>
+      </div>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> WanderAway — All rights reserved mad by saira.</p>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // small script to update year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
+
+
